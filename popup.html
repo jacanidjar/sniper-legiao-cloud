@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sniper Legiao Cloud</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="app">
+        <h1>
+            <img src="logo.png" alt="Logo" class="logo-img">
+            <span>Sniper Legiao</span>
+            <span style="font-size: 0.5em; color: #888; margin-left: auto;">v1.0</span>
+        </h1>
+
+        <div class="section-card" id="section-aba1">
+            <div class="card-header">
+                <h2>🔎 Aba 1: Busca (Sniper)</h2>
+            </div>
+            <div id="sniperStatus" class="status-box">
+                <span class="status-placeholder">⏳ Abra uma busca no LinkedIn...</span>
+            </div>
+
+            <div class="input-group" style="margin-top: 10px;">
+                <label for="sniperInterval">⏱️ Intervalo entre Conexões:</label>
+                <select id="sniperInterval"
+                    style="width: 100%; padding: 8px; border-radius: 4px; background: #333; color: white; border: 1px solid #444;">
+                    <option value="test">⚡ Teste/Rápido (30s - 1m) [RISCO]</option>
+                    <option value="safe" selected>🛡️ Seguro (20 - 30 min) [RECOMENDADO]</option>
+                    <option value="slow">🐢 Lento (45 - 60 min) [ULTRA SEGURO]</option>
+                </select>
+            </div>
+
+            <div style="margin-top: 10px; margin-bottom: 10px;">
+                <button id="btnStartSniper" class="btn-action">🎯 Iniciar Sniper</button>
+            </div>
+
+            <div class="log-container">
+                <div class="log-header">
+                    <span>Diário Sniper:</span>
+                    <span id="clearSniperLog"
+                        style="cursor: pointer; float: right; font-size: 10px; color: #ff4d4d;">🗑️ Limpar</span>
+                </div>
+                <div id="logSniper" class="log-content"></div>
+            </div>
+        </div>
+
+        <div class="section-card" id="section-aba2">
+            <div class="card-header">
+                <h2>🛡️ Aba 2: Conexões (Sentinela)</h2>
+            </div>
+            <p class="instruction-text">O Sentinela monitora esta aba para enviar boas-vindas.</p>
+            <div class="variable-hint"
+                style="background: rgba(255,255,255,0.05); padding: 8px; border-radius: 4px; margin-bottom: 10px; font-size: 11px; color: #aaa; border-left: 3px solid #7c4dff;">
+                💡 <b>Dica:</b> Use <code>{nome}</code> na mensagem para o sistema substituir automaticamente pelo
+                primeiro nome da pessoa.
+            </div>
+
+            <div class="input-group">
+                <label for="msg1">1. Boas-vindas (Novas Conexões):</label>
+                <textarea id="msg1" placeholder="Olá {nome}, obrigado por conectar..."></textarea>
+            </div>
+
+            <div class="input-group">
+                <label for="msg2">2. Networking (Follow-up):</label>
+                <textarea id="msg2" placeholder="Gostaria de saber mais sobre..."></textarea>
+            </div>
+
+            <div class="input-group">
+                <label for="msg3">3. Mensagem Direta (Backup):</label>
+                <textarea id="msg3" placeholder="Apenas mantendo contato..."></textarea>
+            </div>
+            <div style="margin-top: 10px; margin-bottom: 10px;">
+                <button id="btnStartSentinel" class="btn-action">🛡️ Iniciar Sentinela</button>
+            </div>
+            <div class="log-container">
+                <div class="log-header">
+                    <span>Diário Sentinela:</span>
+                    <span id="clearSentinelLog"
+                        style="cursor: pointer; float: right; font-size: 10px; color: #ff4d4d;">🗑️ Limpar</span>
+                </div>
+                <div id="logSentinel" class="log-content"></div>
+            </div>
+        </div>
+
+
+    </div>
+    <script src="popup.js"></script>
+</body>
+
+</html>
